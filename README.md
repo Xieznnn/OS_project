@@ -132,3 +132,9 @@ The `LEBench/` snapshot and `OS_Eval.c` are unmodified upstream; only `scripts/`
 
 `.gitignore` excludes the compiled binary, kernel `.deb` files, ISOs and disk
 images. No file in this repository exceeds 50 MB.
+
+## Results and figures
+
+See the [results and analysis](report/results-analysis.md) for the paper comparison,
+kernel trends, the KPTI verdict, and the transparent huge page experiment.
+It links the figures, data tables, and raw-run evidence.

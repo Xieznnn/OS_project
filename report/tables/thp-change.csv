@@ -1,0 +1,43 @@
+test,change_pct_never_vs_always
+small munmap,-11.785400
+huge munmap,-9.095134
+big munmap,-6.704005
+fork    Child,-3.574177
+small page fault,-3.527525
+fork,-3.130062
+select big,-2.762560
+big send,-1.813237
+epoll big,-1.745083
+small write,-1.535836
+big read,-1.523312
+small read,-1.267606
+context siwtch,-1.133997
+getpid,-0.826446
+mid write,-0.743058
+huge page fault,-0.357873
+recv,0.000000
+ref,0.000000
+select,0.000000
+small mmap,0.000000
+cpu,0.016375
+thr create    Child,0.071247
+mid read,0.117730
+epoll,0.195312
+big mmap,0.253807
+send,0.271370
+mid mmap,0.494438
+big fork    Child,0.494545
+thr create,0.532817
+poll,0.567644
+big fork,0.654629
+huge fork    Child,1.080810
+huge fork,1.234267
+big write,1.251547
+huge mmap,1.415701
+mid page fault,2.890979
+poll big,3.685904
+mid munmap,4.836353
+big page fault,8.749655
+big recv,18.554147
+huge write,21.922306
+huge read,96.766528

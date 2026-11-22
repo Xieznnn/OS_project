@@ -1,0 +1,253 @@
+kernel,test,change_pct_vs_4_19_10
+4.19.10-041910-generic,big fork,0.000000
+4.19.10-041910-generic,big fork    Child,0.000000
+4.19.10-041910-generic,big mmap,0.000000
+4.19.10-041910-generic,big munmap,0.000000
+4.19.10-041910-generic,big page fault,0.000000
+4.19.10-041910-generic,big read,0.000000
+4.19.10-041910-generic,big recv,0.000000
+4.19.10-041910-generic,big send,0.000000
+4.19.10-041910-generic,big write,0.000000
+4.19.10-041910-generic,context siwtch,0.000000
+4.19.10-041910-generic,cpu,0.000000
+4.19.10-041910-generic,epoll,0.000000
+4.19.10-041910-generic,epoll big,0.000000
+4.19.10-041910-generic,fork,0.000000
+4.19.10-041910-generic,fork    Child,0.000000
+4.19.10-041910-generic,getpid,0.000000
+4.19.10-041910-generic,huge fork,0.000000
+4.19.10-041910-generic,huge fork    Child,0.000000
+4.19.10-041910-generic,huge mmap,0.000000
+4.19.10-041910-generic,huge munmap,0.000000
+4.19.10-041910-generic,huge page fault,0.000000
+4.19.10-041910-generic,huge read,0.000000
+4.19.10-041910-generic,huge write,0.000000
+4.19.10-041910-generic,mid mmap,0.000000
+4.19.10-041910-generic,mid munmap,0.000000
+4.19.10-041910-generic,mid page fault,0.000000
+4.19.10-041910-generic,mid read,0.000000
+4.19.10-041910-generic,mid write,0.000000
+4.19.10-041910-generic,poll,0.000000
+4.19.10-041910-generic,poll big,0.000000
+4.19.10-041910-generic,recv,0.000000
+4.19.10-041910-generic,ref,0.000000
+4.19.10-041910-generic,select,0.000000
+4.19.10-041910-generic,select big,0.000000
+4.19.10-041910-generic,send,0.000000
+4.19.10-041910-generic,small mmap,0.000000
+4.19.10-041910-generic,small munmap,0.000000
+4.19.10-041910-generic,small page fault,0.000000
+4.19.10-041910-generic,small read,0.000000
+4.19.10-041910-generic,small write,0.000000
+4.19.10-041910-generic,thr create,0.000000
+4.19.10-041910-generic,thr create    Child,0.000000
+4.20.13-042013-generic,big fork,-3.044726
+4.20.13-042013-generic,big fork    Child,-2.958433
+4.20.13-042013-generic,big mmap,0.136054
+4.20.13-042013-generic,big munmap,3.234765
+4.20.13-042013-generic,big page fault,8.999713
+4.20.13-042013-generic,big read,3.126980
+4.20.13-042013-generic,big recv,2.532861
+4.20.13-042013-generic,big send,1.553864
+4.20.13-042013-generic,big write,3.040412
+4.20.13-042013-generic,context siwtch,17.428301
+4.20.13-042013-generic,cpu,2.735435
+4.20.13-042013-generic,epoll,1.992288
+4.20.13-042013-generic,epoll big,4.932939
+4.20.13-042013-generic,fork,8.159559
+4.20.13-042013-generic,fork    Child,3.410708
+4.20.13-042013-generic,getpid,4.081633
+4.20.13-042013-generic,huge fork,-2.204803
+4.20.13-042013-generic,huge fork    Child,-2.290093
+4.20.13-042013-generic,huge mmap,0.544959
+4.20.13-042013-generic,huge munmap,2.458362
+4.20.13-042013-generic,huge page fault,4.627249
+4.20.13-042013-generic,huge read,2.258078
+4.20.13-042013-generic,huge write,-2.945082
+4.20.13-042013-generic,mid mmap,-0.526316
+4.20.13-042013-generic,mid munmap,22.727273
+4.20.13-042013-generic,mid page fault,14.178218
+4.20.13-042013-generic,mid read,2.292191
+4.20.13-042013-generic,mid write,16.971094
+4.20.13-042013-generic,poll,-0.281162
+4.20.13-042013-generic,poll big,-0.475932
+4.20.13-042013-generic,recv,-0.969529
+4.20.13-042013-generic,ref,-2.816901
+4.20.13-042013-generic,select,0.000000
+4.20.13-042013-generic,select big,0.928213
+4.20.13-042013-generic,send,-4.005722
+4.20.13-042013-generic,small mmap,3.221289
+4.20.13-042013-generic,small munmap,48.645465
+4.20.13-042013-generic,small page fault,15.055762
+4.20.13-042013-generic,small read,2.678571
+4.20.13-042013-generic,small write,4.031765
+4.20.13-042013-generic,thr create,1.430873
+4.20.13-042013-generic,thr create    Child,-4.563456
+5.1.0-050100-generic,big fork,3.781111
+5.1.0-050100-generic,big fork    Child,3.583451
+5.1.0-050100-generic,big mmap,1.768707
+5.1.0-050100-generic,big munmap,4.533678
+5.1.0-050100-generic,big page fault,8.598452
+5.1.0-050100-generic,big read,0.437625
+5.1.0-050100-generic,big recv,-0.576340
+5.1.0-050100-generic,big send,6.382313
+5.1.0-050100-generic,big write,2.566442
+5.1.0-050100-generic,context siwtch,28.458872
+5.1.0-050100-generic,cpu,5.580780
+5.1.0-050100-generic,epoll,0.192802
+5.1.0-050100-generic,epoll big,6.910617
+5.1.0-050100-generic,fork,5.950912
+5.1.0-050100-generic,fork    Child,0.459293
+5.1.0-050100-generic,getpid,-1.632653
+5.1.0-050100-generic,huge fork,3.274268
+5.1.0-050100-generic,huge fork    Child,3.005468
+5.1.0-050100-generic,huge mmap,0.817439
+5.1.0-050100-generic,huge munmap,14.055370
+5.1.0-050100-generic,huge page fault,-4.970009
+5.1.0-050100-generic,huge read,7.254099
+5.1.0-050100-generic,huge write,32.428839
+5.1.0-050100-generic,mid mmap,2.236842
+5.1.0-050100-generic,mid munmap,4.822418
+5.1.0-050100-generic,mid page fault,8.475248
+5.1.0-050100-generic,mid read,1.435768
+5.1.0-050100-generic,mid write,-6.029438
+5.1.0-050100-generic,poll,-0.656045
+5.1.0-050100-generic,poll big,3.985456
+5.1.0-050100-generic,recv,0.831025
+5.1.0-050100-generic,ref,-15.492958
+5.1.0-050100-generic,select,1.983299
+5.1.0-050100-generic,select big,8.956733
+5.1.0-050100-generic,send,-4.005722
+5.1.0-050100-generic,small mmap,3.081232
+5.1.0-050100-generic,small munmap,3.533569
+5.1.0-050100-generic,small page fault,4.027261
+5.1.0-050100-generic,small read,-9.226190
+5.1.0-050100-generic,small write,-17.104459
+5.1.0-050100-generic,thr create,12.652272
+5.1.0-050100-generic,thr create    Child,0.517552
+5.2.0-050200-generic,big fork,3.144670
+5.2.0-050200-generic,big fork    Child,2.797052
+5.2.0-050200-generic,big mmap,6.122449
+5.2.0-050200-generic,big munmap,12.468051
+5.2.0-050200-generic,big page fault,10.834050
+5.2.0-050200-generic,big read,0.658843
+5.2.0-050200-generic,big recv,2.340748
+5.2.0-050200-generic,big send,5.412452
+5.2.0-050200-generic,big write,1.455263
+5.2.0-050200-generic,context siwtch,32.429877
+5.2.0-050200-generic,cpu,5.602099
+5.2.0-050200-generic,epoll,-1.221080
+5.2.0-050200-generic,epoll big,10.215126
+5.2.0-050200-generic,fork,6.565741
+5.2.0-050200-generic,fork    Child,1.186029
+5.2.0-050200-generic,getpid,0.816327
+5.2.0-050200-generic,huge fork,2.200101
+5.2.0-050200-generic,huge fork    Child,1.911130
+5.2.0-050200-generic,huge mmap,0.953678
+5.2.0-050200-generic,huge munmap,22.565645
+5.2.0-050200-generic,huge page fault,8.140531
+5.2.0-050200-generic,huge read,10.444591
+5.2.0-050200-generic,huge write,46.677896
+5.2.0-050200-generic,mid mmap,4.868421
+5.2.0-050200-generic,mid munmap,7.657217
+5.2.0-050200-generic,mid page fault,9.702970
+5.2.0-050200-generic,mid read,3.224181
+5.2.0-050200-generic,mid write,-6.153573
+5.2.0-050200-generic,poll,-2.436739
+5.2.0-050200-generic,poll big,5.127259
+5.2.0-050200-generic,recv,3.047091
+5.2.0-050200-generic,ref,-15.492958
+5.2.0-050200-generic,select,-0.208768
+5.2.0-050200-generic,select big,9.289904
+5.2.0-050200-generic,send,-4.148784
+5.2.0-050200-generic,small mmap,5.182073
+5.2.0-050200-generic,small munmap,2.237927
+5.2.0-050200-generic,small page fault,4.832714
+5.2.0-050200-generic,small read,-7.291667
+5.2.0-050200-generic,small write,-16.004887
+5.2.0-050200-generic,thr create,21.379310
+5.2.0-050200-generic,thr create    Child,9.171917
+5.3.0-050300-generic,big fork,0.714863
+5.3.0-050300-generic,big fork    Child,0.161382
+5.3.0-050300-generic,big mmap,-0.136054
+5.3.0-050300-generic,big munmap,7.538470
+5.3.0-050300-generic,big page fault,6.047578
+5.3.0-050300-generic,big read,0.495834
+5.3.0-050300-generic,big recv,-2.821031
+5.3.0-050300-generic,big send,39.920743
+5.3.0-050300-generic,big write,0.523998
+5.3.0-050300-generic,context siwtch,16.073117
+5.3.0-050300-generic,cpu,0.003286
+5.3.0-050300-generic,epoll,-5.655527
+5.3.0-050300-generic,epoll big,7.432133
+5.3.0-050300-generic,fork,2.140552
+5.3.0-050300-generic,fork    Child,-3.763912
+5.3.0-050300-generic,getpid,-3.265306
+5.3.0-050300-generic,huge fork,1.915641
+5.3.0-050300-generic,huge fork    Child,1.566561
+5.3.0-050300-generic,huge mmap,-1.634877
+5.3.0-050300-generic,huge munmap,12.685096
+5.3.0-050300-generic,huge page fault,5.884033
+5.3.0-050300-generic,huge read,4.242595
+5.3.0-050300-generic,huge write,43.961709
+5.3.0-050300-generic,mid mmap,0.000000
+5.3.0-050300-generic,mid munmap,3.242098
+5.3.0-050300-generic,mid page fault,5.861386
+5.3.0-050300-generic,mid read,-1.108312
+5.3.0-050300-generic,mid write,-11.189927
+5.3.0-050300-generic,poll,-5.529522
+5.3.0-050300-generic,poll big,6.767244
+5.3.0-050300-generic,recv,-3.185596
+5.3.0-050300-generic,ref,-15.492958
+5.3.0-050300-generic,select,-2.922756
+5.3.0-050300-generic,select big,8.871820
+5.3.0-050300-generic,send,2.288984
+5.3.0-050300-generic,small mmap,0.140056
+5.3.0-050300-generic,small munmap,-1.295642
+5.3.0-050300-generic,small page fault,-0.495663
+5.3.0-050300-generic,small read,-12.946429
+5.3.0-050300-generic,small write,-20.830788
+5.3.0-050300-generic,thr create,11.988398
+5.3.0-050300-generic,thr create    Child,4.954995
+5.4.0-42-generic,big fork,-6.160208
+5.4.0-42-generic,big fork    Child,-6.929523
+5.4.0-42-generic,big mmap,2.721088
+5.4.0-42-generic,big munmap,10.365687
+5.4.0-42-generic,big page fault,6.534824
+5.4.0-42-generic,big read,0.907523
+5.4.0-42-generic,big recv,0.591507
+5.4.0-42-generic,big send,37.657733
+5.4.0-42-generic,big write,1.359060
+5.4.0-42-generic,context siwtch,19.240466
+5.4.0-42-generic,cpu,-0.025462
+5.4.0-42-generic,epoll,-6.169666
+5.4.0-42-generic,epoll big,8.646125
+5.4.0-42-generic,fork,6.232174
+5.4.0-42-generic,fork    Child,2.511816
+5.4.0-42-generic,getpid,-4.081633
+5.4.0-42-generic,huge fork,-6.645853
+5.4.0-42-generic,huge fork    Child,-7.099986
+5.4.0-42-generic,huge mmap,-0.136240
+5.4.0-42-generic,huge munmap,10.664023
+5.4.0-42-generic,huge page fault,5.112825
+5.4.0-42-generic,huge read,1.587820
+5.4.0-42-generic,huge write,1.537285
+5.4.0-42-generic,mid mmap,1.578947
+5.4.0-42-generic,mid munmap,-0.814598
+5.4.0-42-generic,mid page fault,7.445545
+5.4.0-42-generic,mid read,0.730479
+5.4.0-42-generic,mid write,5.905302
+5.4.0-42-generic,poll,-5.342081
+5.4.0-42-generic,poll big,5.541325
+5.4.0-42-generic,recv,-4.293629
+5.4.0-42-generic,ref,-15.492958
+5.4.0-42-generic,select,-4.697286
+5.4.0-42-generic,select big,10.128018
+5.4.0-42-generic,send,-0.286123
+5.4.0-42-generic,small mmap,1.680672
+5.4.0-42-generic,small munmap,-1.001178
+5.4.0-42-generic,small page fault,0.805452
+5.4.0-42-generic,small read,-0.892857
+5.4.0-42-generic,small write,2.748931
+5.4.0-42-generic,thr create,2.597486
+5.4.0-42-generic,thr create    Child,-1.467147
