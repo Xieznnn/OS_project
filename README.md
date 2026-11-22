@@ -17,8 +17,8 @@ Reproduction of two claims from:
    system-call latency. The paper reports roughly 22% averaged over all
    micro-benchmarks, roughly 59% for `read` and roughly 63% for `recv`.
 
-Scope is reduced from the paper: it measures 41 kernels (3.0 to 4.20), we measure
-about 5. Application benchmarks (Redis, Apache, Nginx) are out of scope.
+Scope is reduced from the paper: it measures 41 kernels (3.0 to 4.20), we report
+six kernels with three runs each. Application benchmarks (Redis, Apache, Nginx) are out of scope.
 
 ## 2. Environment
 
@@ -30,8 +30,9 @@ about 5. Application benchmarks (Redis, Apache, Nginx) are out of scope.
 | vCPU / RAM / disk | 8 vCPU, 15 GiB RAM, 40 GiB root disk |
 | gcc | gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0 |
 | Default kernel | 5.4.0-42-generic |
-| Kernels measured so far | 5.4.0-216-generic (one pilot run, n=1; three formal repeats pending) |
-| Baseline kernel | TODO: oldest bootable 4.x kernel, ideally 4.4.5 (paper baseline is 4.0) |
+| Completed three-run kernel sets | 4.19.10-041910-generic, 4.20.13-042013-generic, 5.1.0-050100-generic, 5.2.0-050200-generic, 5.3.0-050300-generic, 5.4.0-42-generic |
+| Pilot kernel | 5.4.0-216-generic (n=1) |
+| Paper baseline | Linux 4.0; the 4.0.5 compatibility build produced no benchmark data on this instance |
 | Meltdown / PTI | CPU reports `Not affected`; PTI is not enabled, so KPTI overhead cannot be measured on this hardware (deviation D6) |
 | Upstream commit | see `docs/upstream-commit.txt` |
 
@@ -64,26 +65,32 @@ repository, so that the repository stays clean.
 
 ```bash
 git clone https://github.com/LinuxPerfStudy/LEBench.git "$HOME/LEBench"
-export LEBENCH_DIR=$HOME/LEBench
+export LEBENCH_DIR="$HOME/LEBench/"
 sudo -E bash scripts/run_one.sh
 ```
 
 The script builds `TEST_DIR/OS_Eval`, sets the `performance` governor when
 `cpufreq` is exposed, and runs `./TEST_DIR/OS_Eval 0 "$(uname -r)"`. It copies the
-generated csv to `results/raw/<kernel>/<timestamp>.csv`.
+generated CSV to `$LEBENCH_DIR/results/raw/<kernel>/<timestamp>.csv`. Keep the trailing slash in `LEBENCH_DIR` because the benchmark appends its output filename directly. Copy each verified CSV to the corresponding path under this repository and retain the matching boot and benchmark log under `results/logs/`.
 
 The pilot run on 5.4.0-216-generic took about 15 minutes; upstream notes expect
 20 to 70 minutes per kernel. The first minute has no output because the program
 calls `sleep(60)`.
 
-Each kernel is measured **three times**, each run after a fresh boot into that
-kernel, with no other workload on the machine.
+Each formal kernel is measured **three times**, each run after a fresh boot into that
+kernel. The 5.1.0, 5.2.0, and 5.3.0 tests use Ubuntu Mainline amd64 generic builds
+with the matching image and modules packages. The boot ID, kernel release,
+and benchmark output are recorded in the matching log for each raw CSV.
+
+The 5.1.0 first-run log ends with a file collection error. LEBench wrote the
+CSV beside the clone because the environment variable lacked a trailing slash.
+The original CSV was recovered and all 42 metrics were verified against the
+existing test set. Subsequent runs used a trailing slash.
 
 ## 5. Aggregating results
 
 ```bash
-export LEBENCH_DIR=$HOME/LEBench
-python3 scripts/summarize.py
+LEBENCH_DIR="$PWD" python3 scripts/summarize.py
 ```
 
 This reads every `results/raw/<kernel>/*.csv`, keeps the `kbest:` values and writes
