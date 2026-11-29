@@ -20,4 +20,3 @@ Kernels that could not be measured on this ECS:
 4.14.336                    -- self-built kernel; NVMe/virtio modules missing, never booted.
 4.4.20                      -- nearest available substitute for paper's 4.4.5; not attempted after the 4.14.10 failure.
 4.9.10                      -- nearest available substitute for paper's 4.9.11; not attempted.
-
