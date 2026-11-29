@@ -1,1 +1,23 @@
+Host: Alibaba Cloud ECS (KVM, full virtualization), Ubuntu 20.04.6 LTS, glibc 2.31, gcc 9.4.0
+CPU: Intel Xeon 6982P-C, 8 vCPU (4 cores x 2 threads), 15 GiB RAM, 40 GiB root disk, 0 swap
+
+Formal measured kernels (3 repeats each; THP=madvise unless noted):
+4.19.10-041910-generic       -- baseline (substitute for paper's 4.19.11)
+4.20.13-042013-generic
+5.1.0-050100-generic
+5.2.0-050200-generic
+5.3.0-050300-generic
 5.4.0-42-generic
+5.4.0-42-generic             -- THP=never  (extension run, 3 repeats)
+5.4.0-42-generic             -- THP=always (extension run, 3 repeats)
+
+Pilot run, n=1, excluded from formal comparison:
+5.4.0-216-generic
+
+Kernels that could not be measured on this ECS:
+4.0.5 compatibility build  -- produced no benchmark data; no startup log recovered.
+4.14.10-041410-generic      -- Ubuntu mainline deb installed; hung before reaching userspace (no journal record, black VNC console, cloud console OS anomaly). See deviations D11.
+4.14.336                    -- self-built kernel; NVMe/virtio modules missing, never booted.
+4.4.20                      -- nearest available substitute for paper's 4.4.5; not attempted after the 4.14.10 failure.
+4.9.10                      -- nearest available substitute for paper's 4.9.11; not attempted.
+
